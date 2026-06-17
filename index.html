@@ -3,276 +3,241 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🔍 HACKSVERSE - El universo de Hacks | OMDb API</title>
+    <meta name="description" content="Explora todo el universo de Hacks: series, películas, episodios y más">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="HACKSVERSE">
+    <title>HACKSVERSE — El universo de Hacks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icons/icon-192.svg">
 </head>
 <body>
-    <!-- Decoración temática -->
-    <div class="spotlight"></div>
-    <div class="microphone-icon">🎤</div>
-    <div class="clapperboard">🎬</div>
-    
-    <button class="glow-button" onclick="location.reload()">⟳ Actualizar</button>
-    
-    <div class="container">
-        <div class="header">
-            <div class="header-glow"></div>
-            <h1>🎭 HACKSVERSE 🎭</h1>
-            <p>Explora todo el universo de "HACKS" | Series, Películas, Episodios y más</p>
-            <div class="header-stats" id="header-stats">
-                <span class="stat">🎬 100+ resultados</span>
-                <span class="stat">⭐ Rating 8.5+</span>
-                <span class="stat">🏆 4 Emmy Awards</span>
+    <div class="bg-mesh" aria-hidden="true"></div>
+    <div class="bg-grain" aria-hidden="true"></div>
+
+    <nav class="top-nav" aria-label="Navegación principal">
+        <div class="nav-inner">
+            <a href="#" class="nav-brand" id="nav-brand">
+                <span class="brand-mark">HV</span>
+                <span class="brand-text">HACKSVERSE</span>
+            </a>
+            <div class="nav-links">
+                <button class="nav-link active" data-menu="home">Inicio</button>
+                <button class="nav-link" data-menu="search">Búsqueda Global</button>
             </div>
         </div>
+    </nav>
 
-        <!-- ============================================
-             MENÚ PRINCIPAL ORGANIZADO
-        ============================================ -->
-        <div class="main-menu">
-            <h2 class="menu-title">🎪 EXPLORADOR HACKSVERSE</h2>
-            <div class="menu-buttons">
-                <button class="menu-btn active" data-menu="search">
-                    🔍 <span>BÚSQUEDA GLOBAL</span>
-                </button>
-                <button class="menu-btn" data-menu="hacks">
-                    🎭 <span>SERIE HACKS</span>
-                </button>
-                <button class="menu-btn" data-menu="gallery">
-                    🖼️ <span>GALERÍA</span>
-                </button>
-            </div>
-        </div>
-
-        <!-- ============================================
-             MENÚ DE BÚSQUEDA CON FILTROS MEJORADOS
-        ============================================ -->
-        <div id="menu-search" class="menu-content active">
-            <div class="filters-panel">
-                <div class="filters-header">
-                    <h3>🎛️ FILTROS AVANZADOS</h3>
-                    <p>Encuentra todo sobre <strong class="neon-text">"HACKS"</strong></p>
+    <main class="container">
+        <!-- INICIO -->
+        <section id="menu-home" class="view active" aria-label="Inicio">
+            <div class="hero">
+                <div class="hero-badge">Universo oficial · OMDb</div>
+                <h1 class="hero-title">
+                    <span class="hero-line">TODO EL</span>
+                    <span class="hero-line hero-accent">UNIVERSO HACKS</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Series, películas, episodios y contenido relacionado con la comedia más premiada de la era streaming.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="hero-search-btn">Explorar catálogo</button>
+                    <button class="btn btn-ghost" id="hero-about-btn">Ver estadísticas</button>
                 </div>
-                
+                <div class="hero-stats" id="header-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">OMDb</span>
+                        <span class="hero-stat-label">Base de datos</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">Series · Film</span>
+                        <span class="hero-stat-label">Multiformato</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">Hacks</span>
+                        <span class="hero-stat-label">Enfoque principal</span>
+                    </div>
+                </div>
+            </div>
+            <div class="featured-strip">
+                <div class="strip-label">Destacado</div>
+                <div class="featured-card">
+                    <div class="featured-poster">
+                        <img
+                            src="https://m.media-amazon.com/images/M/MV5BYzA0ZDY2YzgtMjI1MC00ZDk5LTlhNjYtYjExY2RlY2FhMjNlXkEyXkFqcGc@._V1_SX300.jpg"
+                            alt="Hacks — Poster principal"
+                            referrerpolicy="no-referrer"
+                            loading="eager"
+                        >
+                    </div>
+                    <div class="featured-info">
+                        <span class="featured-tag">Serie · HBO Max</span>
+                        <h2>Hacks</h2>
+                        <p>Jean Smart y Hannah Einbinder en la comedia dramática más aclamada de los últimos años. Emmy, Globos de Oro y crítica unánime.</p>
+                        <div class="featured-meta">
+                            <span>2021 — presente</span>
+                            <span>Comedia · Drama</span>
+                            <span>★ 8.5+ IMDb</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BÚSQUEDA GLOBAL -->
+        <section id="menu-search" class="view" aria-label="Búsqueda global">
+            <div class="search-header">
+                <div>
+                    <h2 class="section-title">Búsqueda Global</h2>
+                    <p class="section-desc">Filtra y descubre todo el contenido relacionado con <strong>Hacks</strong> en la base OMDb.</p>
+                </div>
+            </div>
+
+            <div class="filters-panel">
+                <div class="filters-toolbar">
+                    <span class="filters-label">Filtros</span>
+                    <button id="reset-filters" class="btn-text" type="button">Restablecer</button>
+                </div>
+
                 <div class="filters-grid">
-                    <!-- FILTRO DE AÑOS -->
-                    <div class="filter-card filter-year">
-                        <div class="filter-icon">📅</div>
-                        <div class="filter-content">
-                            <label>AÑO DE LANZAMIENTO</label>
-                            <select id="year-filter">
-                                <option value="all">🎯 Todos los años</option>
-                                <option value="2021">🎬 2021 - Temporada 1</option>
-                                <option value="2022">🎭 2022 - Temporada 2</option>
-                                <option value="2024">⭐ 2024 - Temporada 3</option>
-                                <option value="2015-2020">⏪ 2015-2020</option>
-                                <option value="2023">🔄 2023</option>
-                                <option value="2025">🌟 2025 - Próximamente</option>
-                            </select>
-                        </div>
+                    <div class="filter-group">
+                        <label for="year-filter">Año</label>
+                        <select id="year-filter">
+                            <option value="all">Todos los años</option>
+                            <option value="2025">2025</option>
+                            <option value="2024">2024 — Temp. 3</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022 — Temp. 2</option>
+                            <option value="2021">2021 — Temp. 1</option>
+                            <option value="2015-2020">2015 – 2020</option>
+                        </select>
                     </div>
 
-                    <!-- FILTRO DE GÉNERO -->
-                    <div class="filter-card filter-genre">
-                        <div class="filter-icon">🎭</div>
-                        <div class="filter-content">
-                            <label>GÉNERO / TIPO</label>
-                            <select id="genre-filter">
-                                <option value="all">🎪 Todos los géneros</option>
-                                <option value="series">📺 Series de TV</option>
-                                <option value="movie">🎥 Películas</option>
-                                <option value="episode">📖 Episodios</option>
-                                <option value="game">🎮 Videojuegos</option>
-                                <option value="comedy">😄 Comedia</option>
-                                <option value="drama">🎭 Drama</option>
-                            </select>
-                        </div>
+                    <div class="filter-group">
+                        <label for="type-filter">Tipo</label>
+                        <select id="type-filter">
+                            <option value="all">Todos</option>
+                            <option value="series">Series</option>
+                            <option value="movie">Películas</option>
+                            <option value="episode">Episodios</option>
+                            <option value="game">Videojuegos</option>
+                        </select>
                     </div>
 
-                    <!-- FILTRO DE RATING -->
-                    <div class="filter-card filter-rating">
-                        <div class="filter-icon">⭐</div>
-                        <div class="filter-content">
-                            <label>IMDb RATING</label>
-                            <select id="rating-filter">
-                                <option value="all">🌟 Todos los ratings</option>
-                                <option value="9">🏆 9+ (Excelente)</option>
-                                <option value="8">⭐ 8+ (Muy bueno)</option>
-                                <option value="7">👍 7+ (Bueno)</option>
-                                <option value="6">👌 6+ (Aceptable)</option>
-                            </select>
-                        </div>
+                    <div class="filter-group">
+                        <label for="genre-filter">Género</label>
+                        <select id="genre-filter">
+                            <option value="all">Todos</option>
+                            <option value="comedy">Comedia</option>
+                            <option value="drama">Drama</option>
+                            <option value="action">Acción</option>
+                            <option value="thriller">Thriller</option>
+                        </select>
                     </div>
 
-                    <!-- FILTRO DE ORDEN -->
-                    <div class="filter-card filter-sort">
-                        <div class="filter-icon">🔄</div>
-                        <div class="filter-content">
-                            <label>ORDENAR POR</label>
-                            <select id="sort-filter">
-                                <option value="year">📅 Año (reciente primero)</option>
-                                <option value="year_asc">📅 Año (antiguo primero)</option>
-                                <option value="title">🔤 Título A-Z</option>
-                                <option value="rating">⭐ Rating (mejores primero)</option>
-                            </select>
-                        </div>
+                    <div class="filter-group">
+                        <label for="rating-filter">Rating IMDb</label>
+                        <select id="rating-filter">
+                            <option value="all">Cualquier rating</option>
+                            <option value="9">9+ Excelente</option>
+                            <option value="8">8+ Muy bueno</option>
+                            <option value="7">7+ Bueno</option>
+                            <option value="6">6+ Aceptable</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="sort-filter">Ordenar</label>
+                        <select id="sort-filter">
+                            <option value="year">Año ↓ reciente</option>
+                            <option value="year_asc">Año ↑ antiguo</option>
+                            <option value="title">Título A–Z</option>
+                            <option value="rating">Rating ↓ mejor</option>
+                        </select>
                     </div>
                 </div>
 
                 <div class="search-actions">
-                    <button id="search-btn" class="search-button">
-                        🔍 BUSCAR EN EL UNIVERSO HACKS
-                    </button>
-                    <button id="reset-filters" class="reset-button">
-                        🗑️ LIMPIAR FILTROS
+                    <button id="search-btn" class="btn btn-primary btn-wide">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                        Buscar en OMDb
                     </button>
                 </div>
             </div>
-        </div>
-
-        <!-- ============================================
-             MENÚ DE LA SERIE HACKS
-        ============================================ -->
-        <div id="menu-hacks" class="menu-content">
-            <div class="selector-container">
-                <div class="season-selector">
-                    <label for="season-select">📺 SELECCIONA TEMPORADA:</label>
-                    <select id="season-select">
-                        <option value="1">🌸 TEMPORADA 1 (2021) - 10 Episodios</option>
-                        <option value="2">🔥 TEMPORADA 2 (2022) - 8 Episodios</option>
-                        <option value="3">⭐ TEMPORADA 3 (2024) - 9 Episodios</option>
-                    </select>
-                </div>
-            </div>
-        </div>
-
-        <!-- ============================================
-             MENÚ DE GALERÍA
-        ============================================ -->
-        <div id="menu-gallery" class="menu-content">
-            <div class="gallery-container">
-                <h3>🎨 GALERÍA DE HACKS</h3>
-                <div class="gallery-grid" id="gallery-grid">
-                    <!-- Imágenes dinámicas -->
-                </div>
-            </div>
-        </div>
+        </section>
 
         <!-- LOADING -->
-        <div id="loading" class="loading hidden">
+        <div id="loading" class="loading hidden" role="status" aria-live="polite">
             <div class="spinner"></div>
-            <p>🔍 Explorando el universo HACKS...</p>
-            <div class="loading-bar"></div>
+            <p>Consultando OMDb…</p>
         </div>
 
-        <!-- ============================================
-             RESULTADOS DE BÚSQUEDA (TARJETAS MEJORADAS)
-        ============================================ -->
-        <div id="search-results" class="search-results hidden">
+        <!-- RESULTADOS -->
+        <section id="search-results" class="search-results hidden" aria-label="Resultados de búsqueda">
             <div class="results-header">
-                <h3>📋 RESULTADOS ENCONTRADOS</h3>
+                <h3 class="section-title-sm">Resultados</h3>
                 <span id="results-count" class="results-count">0 resultados</span>
             </div>
             <div id="results-list" class="results-grid"></div>
-            <div class="pagination" id="pagination"></div>
-        </div>
+            <nav class="pagination" id="pagination" aria-label="Paginación"></nav>
+        </section>
 
-        <!-- ============================================
-             TARJETA DE DETALLE
-        ============================================ -->
-        <div id="result-section" class="result-section hidden">
-            <div class="movie-card">
-                <button id="close-result" class="close-result">✖</button>
+        <!-- DETALLE -->
+        <section id="result-section" class="result-section hidden" aria-label="Detalle">
+            <article class="movie-card">
+                <button id="close-result" class="close-result" aria-label="Cerrar">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+                </button>
                 <div class="poster-container">
-                    <img id="movie-poster" alt="Poster">
-                    <div class="rating-badge" id="rating-badge">⭐ 0.0</div>
+                    <img id="movie-poster" alt="Poster" referrerpolicy="no-referrer">
+                    <div class="rating-badge" id="rating-badge">★ 0.0</div>
                 </div>
                 <div class="info-container">
                     <h2 id="movie-title">Hacks</h2>
                     <div class="meta-badges">
-                        <span class="type-badge" id="type-badge">🎬 Serie</span>
+                        <span class="type-badge" id="type-badge">Serie</span>
                         <span class="year-badge" id="year-badge">2021</span>
-                    </div>
-                    
-                    <div class="episodes-fugaz-section" id="episodes-section">
-                        <div class="episodes-header">
-                            <span class="episodes-icon">⚡</span>
-                            <h3>📺 EPISODIOS - CLICK PARA DETALLES</h3>
-                            <span class="episodes-icon">💨</span>
-                        </div>
-                        <div id="episodes-list" class="episodes-grid"></div>
                     </div>
 
                     <div class="info-grid">
-                        <div class="info-card"><div class="info-label">📅 AÑO</div><div class="info-value" id="movie-year">--</div></div>
-                        <div class="info-card"><div class="info-label">⭐ IMDb RATING</div><div class="info-value" id="movie-rating">--</div></div>
-                        <div class="info-card"><div class="info-label">🎭 GÉNERO</div><div class="info-value" id="movie-genre">--</div></div>
-                        <div class="info-card"><div class="info-label">🎬 DIRECTOR</div><div class="info-value" id="movie-director">--</div></div>
-                        <div class="info-card"><div class="info-label">⭐ ELENCO</div><div class="info-value" id="movie-actors">--</div></div>
-                        <div class="info-card"><div class="info-label">🏆 PREMIOS</div><div class="info-value" id="movie-awards">--</div></div>
-                        <div class="info-card"><div class="info-label">⏱️ DURACIÓN</div><div class="info-value" id="movie-runtime">--</div></div>
-                        <div class="info-card"><div class="info-label">🌍 PAÍS</div><div class="info-value" id="movie-country">--</div></div>
+                        <div class="info-card"><div class="info-label">Año</div><div class="info-value" id="movie-year">--</div></div>
+                        <div class="info-card"><div class="info-label">IMDb Rating</div><div class="info-value" id="movie-rating">--</div></div>
+                        <div class="info-card"><div class="info-label">Género</div><div class="info-value" id="movie-genre">--</div></div>
+                        <div class="info-card"><div class="info-label">Director</div><div class="info-value" id="movie-director">--</div></div>
+                        <div class="info-card"><div class="info-label">Elenco</div><div class="info-value" id="movie-actors">--</div></div>
+                        <div class="info-card"><div class="info-label">Premios</div><div class="info-value" id="movie-awards">--</div></div>
+                        <div class="info-card"><div class="info-label">Duración</div><div class="info-value" id="movie-runtime">--</div></div>
+                        <div class="info-card"><div class="info-label">País</div><div class="info-value" id="movie-country">--</div></div>
                     </div>
                     <div class="plot-section">
-                        <div class="plot-label">📖 SINOPSIS COMPLETA</div>
+                        <div class="plot-label">Sinopsis</div>
                         <div id="movie-plot">--</div>
                     </div>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
 
-        <!-- ============================================
-             MODAL DE EPISODIO MEJORADO
-        ============================================ -->
-        <div id="episode-modal" class="modal hidden">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h2 id="modal-title">🎭 Detalle del Episodio</h2>
-                    <button class="modal-close">&times;</button>
-                </div>
-                <div class="modal-body">
-                    <div class="modal-poster">
-                        <img id="modal-poster" alt="Poster">
-                    </div>
-                    <div class="modal-info">
-                        <div class="modal-detail-card">
-                            <span class="modal-icon">📺</span>
-                            <div><strong>Título:</strong> <span id="modal-ep-title">--</span></div>
-                        </div>
-                        <div class="modal-detail-card">
-                            <span class="modal-icon">📅</span>
-                            <div><strong>Temporada/Episodio:</strong> <span id="modal-season-ep">--</span></div>
-                        </div>
-                        <div class="modal-detail-card">
-                            <span class="modal-icon">⭐</span>
-                            <div><strong>Rating IMDb:</strong> <span id="modal-rating">--</span></div>
-                        </div>
-                        <div class="modal-detail-card">
-                            <span class="modal-icon">🎬</span>
-                            <div><strong>Director:</strong> <span id="modal-director">--</span></div>
-                        </div>
-                        <div class="modal-detail-card">
-                            <span class="modal-icon">✍️</span>
-                            <div><strong>Escritor:</strong> <span id="modal-writer">--</span></div>
-                        </div>
-                        <div class="modal-plot-container">
-                            <strong>📖 Sinopsis detallada:</strong>
-                            <p id="modal-plot" class="modal-plot">--</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- MENSAJE DE ERROR -->
-        <div id="error-message" class="error-message hidden">
+        <!-- ERROR -->
+        <div id="error-message" class="error-message hidden" role="alert">
             <div class="error-content">
-                <span class="error-icon">⚠️</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
                 <p id="error-text">Error al cargar los datos</p>
             </div>
         </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+        <span>HACKSVERSE</span>
+        <span class="footer-dot">·</span>
+        <span>Datos vía OMDb API</span>
+    </footer>
 
     <script src="script.js"></script>
 </body>
-</html>             
+</html>
